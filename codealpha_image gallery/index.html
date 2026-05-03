@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✨ Premium Image Gallery</h1>
+
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('tech')">Tech</button>
+</div>
+
+<div class="gallery">
+
+    <!-- Nature -->
+    <div class="card nature"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800"></div>
+    <div class="card nature"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"></div>
+    <div class="card nature"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"></div>
+
+    <!-- City -->
+    <div class="card city"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=800"></div>
+    <div class="card city"><img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800"></div>
+    <div class="card city"><img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=800"></div>
+
+    <!-- Tech -->
+    <div class="card tech"><img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=800"></div>
+    <div class="card tech"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800"></div>
+    <div class="card tech"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"></div>
+
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
